@@ -13,6 +13,7 @@
   <a href="https://github.com/danish-119/cui-feedback-helper/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/danish-119/cui-feedback-helper?label=download&color=4338ca"></a>
   <img alt="Manifest V3" src="https://img.shields.io/badge/manifest-v3-2e256e">
   <img alt="Chrome" src="https://img.shields.io/badge/Chrome-102%2B-4285F4?logo=googlechrome&logoColor=white">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-16a34a"></a>
 </p>
 
 > [!IMPORTANT]
@@ -113,6 +114,10 @@ screenshots/        Images used in this README
 ## Disclaimer
 
 This is an independent student project. It is **not** affiliated with or endorsed by COMSATS University Islamabad. The university name and logo belong to their owners. Feedback helps improve teaching, so review what you submit and use the extension in line with your university's policy.
+
+## License
+
+Released under the [MIT License](LICENSE). The university name and logo are not covered by this license.
 
 ## Author
 
