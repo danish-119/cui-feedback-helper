@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUI Feedback Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <img class="logo" src="icons/icon-48.png" alt="" width="40" height="40">
+    <div class="header-text">
+      <h1>CUI Feedback Helper</h1>
+      <p>Course &amp; faculty feedback, filled in seconds</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-status" id="pageStatus" data-state="checking">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="pageStatusText">Checking this tab…</span>
+    </div>
+
+    <section class="card" aria-labelledby="actionsTitle">
+      <h2 id="actionsTitle" class="card-title">Actions</h2>
+      <button class="btn btn-primary" id="fillNowBtn" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>
+        Fill this survey
+      </button>
+      <button class="btn btn-secondary" id="fillAllBtn" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        Fill all available surveys
+      </button>
+
+      <div class="batch" id="batchBox" hidden>
+        <div class="batch-row">
+          <span class="batch-label">Batch in progress</span>
+          <span class="batch-count" id="batchCount">0 / 0</span>
+        </div>
+        <div class="progress" role="progressbar" aria-labelledby="batchCount" id="batchBar">
+          <div class="progress-fill" id="batchFill"></div>
+        </div>
+        <button class="btn btn-danger" id="stopBatchBtn" type="button">Stop batch</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="settingsTitle">
+      <h2 id="settingsTitle" class="card-title">Settings</h2>
+
+      <div class="field">
+        <span class="field-label" id="ratingLabel">Rating</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="ratingLabel">
+          <label><input type="radio" name="ratingLevel" value="5"><span>Excellent</span></label>
+          <label><input type="radio" name="ratingLevel" value="4"><span>Very good</span></label>
+          <label><input type="radio" name="ratingLevel" value="3"><span>Good</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="field-label" id="modeLabel">When filled</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="modeLabel">
+          <label><input type="radio" name="submissionMode" value="confirm"><span>Ask first</span></label>
+          <label><input type="radio" name="submissionMode" value="auto"><span>Auto-submit (3s)</span></label>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="statusText" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <a href="https://danish-developer.vercel.app" target="_blank" rel="noopener" title="Open portfolio">
+      Developed by <strong>Muhammad Danish</strong> (FA23-BSE-105) ↗
+    </a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
