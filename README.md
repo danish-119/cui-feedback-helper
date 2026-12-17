@@ -21,16 +21,9 @@
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/popup-light.png" alt="Popup on a survey page" width="300">
-  &nbsp;&nbsp;
-  <img src="screenshots/popup-batch-dark.png" alt="Popup during a batch run, dark mode" width="300">
-</p>
-
-<p align="center">
-  <img src="screenshots/survey-summary.png" alt="Survey filled with a summary card before submitting" width="820">
-  <br><sub>Survey filled automatically, with a summary to review before submitting (demo data).</sub>
-</p>
+| Survey page (light) | Batch fill in progress (dark) |
+| :---: | :---: |
+| <img src="screenshots/popup-light.png" alt="Popup on a survey page" width="300"> | <img src="screenshots/popup-batch-dark.png" alt="Popup during a batch run, dark mode" width="300"> |
 
 ## Features
 
