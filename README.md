@@ -102,12 +102,11 @@ screenshots/        Images used in this README
 ## Releasing a new version (maintainers)
 
 1. Bump `version` in `manifest.json`, e.g. `2.1.0` → `2.2.0`.
-2. Build the zip from the project root in PowerShell:
+2. Build the zip from the project root. `tar` ships with Windows 10+, macOS and Linux:
 
-   ```powershell
-   $v = (Get-Content manifest.json | ConvertFrom-Json).version
-   New-Item -ItemType Directory -Force dist | Out-Null
-   Compress-Archive -Force -Path manifest.json, background.js, content.js, popup.html, popup.css, popup.js, icons -DestinationPath "dist/cui-feedback-helper-v$v.zip"
+   ```bash
+   mkdir -p dist
+   tar -a -cf dist/cui-feedback-helper-vX.Y.Z.zip manifest.json background.js content.js popup.html popup.css popup.js icons
    ```
 
 3. Commit, tag and publish:
